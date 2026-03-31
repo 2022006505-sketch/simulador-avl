@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/simulador-avl/static/css/main.e6c13ad2.css",
+    "main.js": "/simulador-avl/static/js/main.52bd00bd.js",
+    "static/js/453.89918d24.chunk.js": "/simulador-avl/static/js/453.89918d24.chunk.js",
+    "index.html": "/simulador-avl/index.html",
+    "main.e6c13ad2.css.map": "/simulador-avl/static/css/main.e6c13ad2.css.map",
+    "main.52bd00bd.js.map": "/simulador-avl/static/js/main.52bd00bd.js.map",
+    "453.89918d24.chunk.js.map": "/simulador-avl/static/js/453.89918d24.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.52bd00bd.js"
+  ]
+}
